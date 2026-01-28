@@ -1,0 +1,49 @@
+{
+  "actions": [
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+    {"hour": 0, "type": "build", "building": "Multistorey House"},
+
+    {"hour": 0, "type": "build", "building": "Brewery"},
+    {"hour": 0, "type": "build", "building": "Brewery"},
+
+    {"hour": 0, "type": "build", "building": "Tannery"},
+    {"hour": 0, "type": "build", "building": "Tannery"},
+    {"hour": 0, "type": "build", "building": "Tannery"},
+    {"hour": 0, "type": "build", "building": "Tannery"},
+    {"hour": 0, "type": "build", "building": "Tannery"},
+    {"hour": 0, "type": "build", "building": "Tannery"},
+
+    {"hour": 0, "type": "build", "building": "Palace"},
+    {"hour": 0, "type": "build", "building": "Church"},
+    {"hour": 0, "type": "build", "building": "Church"},
+    {"hour": 0, "type": "build", "building": "Marketplace"},
+
+    {"hour": 110, "type": "build", "building": "Cannon Camp"},
+
+    {"hour": 120, "type": "build", "building": "Frame House"},
+    {"hour": 120, "type": "build", "building": "Frame House"},
+    {"hour": 120, "type": "train_cannons"},
+
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+    {"hour": 192, "type": "build", "building": "Signpost"},
+
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"},
+    {"hour": 216, "type": "build", "building": "Signpost"}
+  ]
+}

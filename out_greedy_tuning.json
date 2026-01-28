@@ -1,0 +1,255 @@
+{
+  "grid": {
+    "reserve_window_hours": [
+      6,
+      12,
+      18,
+      24,
+      36
+    ],
+    "signpost_buffer_hours": [
+      6,
+      12,
+      18,
+      24,
+      36
+    ],
+    "tile_soft_cap": [
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "target_euphoria_ratio": [
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2
+    ],
+    "supply_ratio_target": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "max_instant_builds_per_hour": [
+      null
+    ],
+    "reserve_curve_cannons_hours": [
+      24,
+      48,
+      72
+    ],
+    "reserve_curve_signposts_hours": [
+      12,
+      24,
+      48
+    ]
+  },
+  "top": [
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 36,
+        "signpost_buffer_hours": 24,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 1.1,
+        "supply_ratio_target": 0.8,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 24,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 24,
+        "signpost_buffer_hours": 36,
+        "tile_soft_cap": 12,
+        "target_euphoria_ratio": 1.1,
+        "supply_ratio_target": 0.4,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 72,
+        "reserve_curve_signposts_hours": 48
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 18,
+        "signpost_buffer_hours": 36,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 0.8,
+        "supply_ratio_target": 0.4,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 48,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 6,
+        "signpost_buffer_hours": 12,
+        "tile_soft_cap": 12,
+        "target_euphoria_ratio": 1.0,
+        "supply_ratio_target": 0.7,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 24,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 36,
+        "signpost_buffer_hours": 18,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 1.1,
+        "supply_ratio_target": 0.7,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 24,
+        "reserve_curve_signposts_hours": 24
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 18,
+        "signpost_buffer_hours": 12,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 1.2,
+        "supply_ratio_target": 0.7,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 24,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 18,
+        "signpost_buffer_hours": 18,
+        "tile_soft_cap": 12,
+        "target_euphoria_ratio": 1.0,
+        "supply_ratio_target": 0.7,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 48,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 18,
+        "signpost_buffer_hours": 36,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 1.2,
+        "supply_ratio_target": 0.4,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 72,
+        "reserve_curve_signposts_hours": 48
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 36,
+        "signpost_buffer_hours": 12,
+        "tile_soft_cap": 16,
+        "target_euphoria_ratio": 1.0,
+        "supply_ratio_target": 0.5,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 72,
+        "reserve_curve_signposts_hours": 24
+      },
+      "checkpoints_ok": false
+    },
+    {
+      "ap_total": 2029560.0,
+      "checkpoints": {
+        "cannons": false,
+        "signposts_day9": false,
+        "signposts_day10": false
+      },
+      "errors": [],
+      "params": {
+        "reserve_window_hours": 24,
+        "signpost_buffer_hours": 6,
+        "tile_soft_cap": 12,
+        "target_euphoria_ratio": 1.0,
+        "supply_ratio_target": 0.6,
+        "max_instant_builds_per_hour": null,
+        "reserve_curve_cannons_hours": 24,
+        "reserve_curve_signposts_hours": 12
+      },
+      "checkpoints_ok": false
+    }
+  ],
+  "total_runs": 120
+}

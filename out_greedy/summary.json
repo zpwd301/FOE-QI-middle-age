@@ -1,0 +1,30 @@
+{
+  "ap_total": 2066790.0,
+  "checkpoints": {
+    "cannons": true,
+    "signposts_day9": true,
+    "signposts_day10": true
+  },
+  "final_resources": {
+    "coins": 3223800.0,
+    "supplies": 280500.0,
+    "alloy": 645.0000000000006,
+    "cannons": 200,
+    "goods": {
+      "brick": 2,
+      "copper": 32,
+      "gunpowder": 32,
+      "honey": 32,
+      "rope": 32
+    }
+  },
+  "expansions": 1,
+  "buildings_completed": {
+    "Multistorey House": 15,
+    "Palace": 6,
+    "Tannery": 3,
+    "Cannon Camp": 1,
+    "Signpost": 14
+  },
+  "errors": []
+}
