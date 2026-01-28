@@ -201,6 +201,12 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# macOS Finder
+.DS_Store
+
+# Local outputs
+/out/
+
 # Marimo
 marimo/_static/
 marimo/_lsp/
